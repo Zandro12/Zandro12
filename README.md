@@ -13,5 +13,3 @@ Actualmente impulso **[AGM Solutions](https://github.com/AGM-SOLUTIONS)**, donde
 - **Datos y Persistencia**: modelado relacional y documental, procesos de integración y almacenes analíticos en `SQL Server` y `MongoDB`.
 
 ---
-
-En los repositorios fijados aquí abajo comparto una selección acotada de proyectos públicos —tanto interfaces web como desarrollos puramente de backend y datos— mientras que los sistemas comerciales y de producción se mantienen en repositorios privados dentro de **AGM Solutions**.
